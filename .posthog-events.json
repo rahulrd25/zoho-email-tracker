@@ -1,0 +1,42 @@
+[
+  {
+    "event": "hero_cta_clicked",
+    "description": "User clicks the 'Join Early Access' primary CTA button in the Hero section to scroll to the waitlist form",
+    "file": "components/Hero.tsx"
+  },
+  {
+    "event": "hero_secondary_cta_clicked",
+    "description": "User clicks the 'How it works' secondary link in the Hero section to scroll to features",
+    "file": "components/Hero.tsx"
+  },
+  {
+    "event": "header_join_waitlist_clicked",
+    "description": "User clicks the 'Join Waitlist' button in the sticky navigation header",
+    "file": "app/page.tsx"
+  },
+  {
+    "event": "faq_item_expanded",
+    "description": "User expands a FAQ accordion item to read the answer",
+    "file": "components/FAQ.tsx"
+  },
+  {
+    "event": "waitlist_form_error",
+    "description": "Waitlist form submission fails with a client-side validation or server-side error",
+    "file": "components/WaitlistForm.tsx"
+  },
+  {
+    "event": "thank_you_back_clicked",
+    "description": "User clicks 'Back to Landing Page' link on the thank-you confirmation page",
+    "file": "app/thank-you/page.tsx"
+  },
+  {
+    "event": "server_waitlist_signup",
+    "description": "Server-side: new waitlist entry successfully inserted into the database",
+    "file": "app/api/waitlist/route.ts"
+  },
+  {
+    "event": "server_waitlist_duplicate_email",
+    "description": "Server-side: waitlist signup rejected because email already exists",
+    "file": "app/api/waitlist/route.ts"
+  }
+]

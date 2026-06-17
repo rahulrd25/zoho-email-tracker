@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-zoho-blue: #0073e6;
+  --color-zoho-blue-hover: #0062c4;
+  --color-zoho-red: #e23c3b;
+  --color-zoho-red-hover: #c6302f;
+  --color-zoho-green: #00b87c;
+  --color-zoho-yellow: #f4b400;
+  --color-zoho-bg: #f8fafc;
+  --color-zoho-border: #e2e8f0;
+  --color-zoho-text-primary: #4c5e70;
+  --color-zoho-text-dark: #2c3e50;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #4c5e70;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+}
+
+/* Custom form validation styles matching modern web guidance */
+.zoho-input:user-invalid {
+  border-color: var(--color-zoho-red);
+  background-color: #fff8f8;
+  outline-color: var(--color-zoho-red);
+}
+
+.zoho-input:user-invalid + .error-msg {
+  display: block;
+}
+
+.zoho-input:required:user-valid {
+  border-color: var(--color-zoho-green);
+}
+
+/* Simple transition effects */
+.transition-zoho {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
